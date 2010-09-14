@@ -1,0 +1,107 @@
+This page describes the PyroCMS coding standards that all developers (core or module) should adhere to.
+
+h2.  File Format
+
+All files should be in UTF-8 format _WITHOUT_ the BOM.  You should always use Unix style line endings (LF).  You can set Git to auto-fix the line endings.
+
+"Click here for more information":http://help.github.com/dealing-with-lineendings/
+
+h2.  Tabs
+
+All tabs are to be real tabs (not soft-tabs).  This allows each developer to choose his/her own tab size.
+
+h2.  Code Indentation
+
+Use Allman style indenting. With the exception of Class declarations, braces are always placed on a line by themselves, and indented at the same level as the control statement that "owns" them.
+
+*Correct*
+
+<pre><code>class Module_name {
+    public function method_name()
+    {
+        foreach($array as $item)
+        {
+            // Code here
+        }
+    }
+}</code></pre>
+
+*In-Correct*
+
+<pre><code>class Module_name {
+    public function method_name() {
+        foreach($array as $item) {
+            // Code here
+        }
+    }
+}</code></pre>
+
+h2.  PHP Closing Tag
+
+The closing tag at the end of a file should always be _omitted_.  This ensures that no accidental output is sent before you want it to be.
+
+Instead, mark the end of the file using the following comment style:
+
+<pre><code>/* End of file filename.php */</code></pre>
+
+h2.  Visibility
+
+Always use visibility declarations on all class methods and variables.
+
+*Correct*
+
+<pre><code>class Module_name {
+    public $property;
+    private $_ci;
+
+    public function method_name()
+    {
+    }
+}</code></pre>
+
+*In-Correct*
+
+<pre><code>class Module_name {
+    var $property;
+    var $_ci;
+
+    function method_name()
+    {
+    }
+}</code></pre>
+
+h2.  Class and Method Naming
+
+Class names should always have their first letter uppercase. Use the PHP 5 __construct() function for constructors unless absolutely necessary.  Multiple words should be separated with an underscore, and not CamelCased. All other class methods should be entirely lowercased and named to clearly indicate their function.
+
+*Example*
+
+<pre><code>class Module_name {
+    public function __construct()
+    {
+        // Construct Logic
+    }
+
+    public function method_name()
+    {
+        // Method Logic
+    }
+}</code></pre>
+
+h2.  Variable Naming
+
+All variable names should describe what they are without being overly verbose.  They should be only contain letters, numbers and underscores (no CamelCase).
+
+All _private_ variables within a class should have their name begin with an underscore.  This helps reduce confusion later in the code.
+
+*Correct*
+
+<pre><code>public $user_name;
+public $password;
+private $_password_hash;</code></pre>
+
+*In-Correct*
+
+<pre><code>public $UserName;  // CamelCased
+public $this_users_password;  // Too verbose
+private $password_hash;  // Missing the first underscore</code></pre>
