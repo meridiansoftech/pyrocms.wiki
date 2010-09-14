@@ -2,9 +2,9 @@ Modules in v1.0 have been significantly improved.  All install, uninstall, upgra
 
 h2.  Details File
 
-The file must be placed in the root of your modules folder (i.e. /third_party/modules/_module_name_/details.php).
+The file must be placed in the root of your modules folder (i.e. /addons/modules/_module_name_/details.php).
 
-The class MUST be named the same as your module name (first letter capitalized) followed by "_details".  It must also extend the Module class.
+The class MUST be named the same as your module name (first letter capitalized) preceded by "Details_" (i.e. News_Details).  It must also extend the Module class.
 
 At MINIMUM the file must contain the following:
 
