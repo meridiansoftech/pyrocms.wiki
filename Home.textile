@@ -1,6 +1,1 @@
-**Official home-page** "http://www.pyrocms.com":http://www.pyrocms.com
-**Documentation** "http://www.pyrocms.com/documentation":http://www.pyrocms.com/documentation
-**Forum** "http://www.pyrocms.com/forums":http://www.pyrocms.com/forums
-
-**Twitter account :** "@PyroCMS":http://twitter.com/PyroCMS
-**Donations :** "http://pledgie.com/campaigns/11617":hhttp://pledgie.com/campaigns/11617
+Welcome to the pyrocms wiki!
