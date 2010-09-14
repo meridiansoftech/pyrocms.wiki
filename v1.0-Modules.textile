@@ -64,7 +64,7 @@ h2.  Best Practices
 
 h3.  Database Interaction
 
-We recommend you us the Database or DBForge libraries for any database interaction (i.e. creating tables).  These two libraries are made available to you as follows:
+We recommend you use the Database or DBForge libraries for any database interaction (i.e. creating tables).  These two libraries are made available to you as follows:
 
 <pre><code>$this->db->query('whatever sql here');
 $this->dbforge->create_table('table_name');</code></pre>
