@@ -8,7 +8,7 @@ All files should be in UTF-8 format _WITHOUT_ the BOM.  You should always use Un
 
 h2.  Tabs
 
-All tabs should be real tabs, not spaces (a.k.a. "soft-tabs").  This allows each developer to choose his/her own tab size.
+All tabs are to be real tabs (not soft-tabs).  This allows each developer to choose his/her own tab size.
 
 h2.  Code Indentation
 
@@ -52,7 +52,6 @@ Always use visibility declarations on all class methods and variables.
 
 <pre><code>class Module_name {
     public $property;
-    protected $other_property;
     private $_ci;
 
     public function method_name()
@@ -64,7 +63,6 @@ Always use visibility declarations on all class methods and variables.
 
 <pre><code>class Module_name {
     var $property;
-    var $other_property;
     var $_ci;
 
     function method_name()
@@ -100,12 +98,10 @@ All _private_ variables within a class should have their name begin with an unde
 
 <pre><code>public $user_name;
 public $password;
-protected $bio;
 private $_password_hash;</code></pre>
 
 *In-Correct*
 
 <pre><code>public $UserName;  // CamelCased
 public $this_users_password;  // Too verbose
-protected $b;  // Not Descriptive 
 private $password_hash;  // Missing the first underscore</code></pre>
