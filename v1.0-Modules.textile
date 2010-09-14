@@ -59,3 +59,19 @@ class Files_details extends Module {
     }
 }
 /* End of file details.php */</code></pre>
+
+h2.  Best Practices
+
+h3.  Database Interaction
+
+We recommend you us the Database or DBForge libraries for any database interaction (i.e. creating tables).  These two libraries are made available to you as follows:
+
+<pre><code>$this->db->query('whatever sql here');
+$this->dbforge->create_table('table_name');</code></pre>
+
+h3.  Other Library Usage
+
+You can access any CI library as you normally would inside a Controller, including loading other libraries:
+
+<pre><code>$this->load->library('whatever');
+$this->whatever->method();</code></pre>
