@@ -1,1 +1,6 @@
-Welcome to the pyrocms wiki!
+**Official home-page** "http://www.pyrocms.com":http://www.pyrocms.com
+**Documentation** "http://www.pyrocms.com/documentation":http://www.pyrocms.com/documentation
+**Forum** "http://www.pyrocms.com/forums":http://www.pyrocms.com/forums
+
+**Thread at the CodeIgniter forum :** "http://codeigniter.com/forums/viewthread/110647/":http://codeigniter.com/forums/viewthread/110647/
+**Twitter account :** "@PyroCMS":http://twitter.com/PyroCMS
