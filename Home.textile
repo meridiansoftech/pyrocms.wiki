@@ -2,7 +2,7 @@
 "http://www.pyrocms.com":http://www.pyrocms.com
 
 **Documentation** 
-"v1.0":http://www.pyrocms.com/documentation or  "v0.9.9.x":http://www.pyrocms.com/documentation
+"http://www.pyrocms.com/docs":http://www.pyrocms.com/docs
 
 **Forum** 
 "http://www.pyrocms.com/forums":http://www.pyrocms.com/forums
